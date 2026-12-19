@@ -1,6 +1,6 @@
 | Практическая работа | PDF |
 | --- | --- |
-| Практическая работа № 1 | [Открыть PDF](https://github.com/rasfrezz/rasulaimalov/blob/a72e09be610a7a07aadcc3de2b7c7f08fcf57415/%D0%A2%D0%B5%D0%BC%D0%B0%201.docx) |
+| Практическая работа № 1 | [Открыть PDF](https://github.com/rasfrezz/rasulaimalov/blob/d7eafad7966de276e7f7ffa7c3f6d867f90adfc7/%D0%A2%D0%B5%D0%BC%D0%B0%201.docx) |
 | Практическая работа № 2 | [Открыть PDF](https://github.com/rasfrezz/rasulaimalov/blob/e28a27a813f98d2ec901528bc7fdf91a381d2c79/%D0%A2%D0%B5%D0%BC%D0%B0%202.docx) |
 | Практическая работа № 3 | [Открыть PDF](https://github.com/rasfrezz/rasulaimalov/blob/8c4e0ffd00a40d6e87c913f78ffc74eee4aaed62/%D0%A2%D0%B5%D0%BC%D0%B0%203.docx) |
 | Практическая работа № 4 | [Открыть PDF](https://github.com/rasfrezz/rasulaimalov/blob/cfbdf05653373c302d6556f28eb9c62956ad0576/%D0%A2%D0%B5%D0%BC%D0%B0%204.docx) |
