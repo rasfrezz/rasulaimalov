@@ -10,10 +10,10 @@
 
 | Лабораторные работы | Файл |
 | --- | --- |
-|ЛР 1 | [Открыть](./%D0%BB%D0%B0%D0%B1%D0%B0%201.docx) |
-|ЛР 6-7| [Открыть](./%D0%BB%D0%B0%D0%B1%D1%8B%206-7.pdf) |
-|ЛР 8| [Открыть](./%D0%BB%D0%B0%D0%B1%D0%B0%208.pdf) |
-|ЛР 9| [Открыть](./%D0%BB%D0%B0%D0%B1%D0%B0%209.pdf) |
+|ЛР 1 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/93b65eeccfc3123422b9ba572de95c17c11de8b6/%D0%9B%D0%A0-1.docx) |
+|ЛР 6-7| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/93b65eeccfc3123422b9ba572de95c17c11de8b6/%D0%9B%D0%A0%206-7.docx) |
+|ЛР 8| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/93b65eeccfc3123422b9ba572de95c17c11de8b6/%D0%9B%D0%A0-8.docx) |
+|ЛР 9| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/93b65eeccfc3123422b9ba572de95c17c11de8b6/%D0%9B%D0%A0-9.docx) |
 
 
 | Практики | Файл |
