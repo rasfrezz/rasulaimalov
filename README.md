@@ -18,7 +18,7 @@
 
 | Практики | Файл |
 | --- | --- |
-|ПР 6 | [Открыть]() |
-|ПР 7| [Открыть]() |
-|ПР 14| [Открыть]() |
-|ПР 15| [Открыть]() |
+|ПР 6 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-6.docx) |
+|ПР 7| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-7.docx) |
+|ПР 14| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-14.docx) |
+|ПР 15| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-15.docx) |
