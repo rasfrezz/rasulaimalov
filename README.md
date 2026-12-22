@@ -22,3 +22,12 @@
 |ПР 7| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-7.docx) |
 |ПР 14| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-14.docx) |
 |ПР 15| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/de82e80edb81412fce2219fde0cc5152b65982b3/%D0%9F%D0%A0-15.docx) |
+|ПР 5 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-5.docx) |
+|ПР 8 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-8.docx) |
+|ПР 9 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-9.docx) |
+|ПР 10 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-10.docx) |
+|ПР 11 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-11.docx) |
+|ПР 12 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-12.docx) |
+|ПР 14| [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-14.docx) |
+|ПР 15 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-15.docx) |
+|ПР 19 | [Открыть](https://github.com/rasfrezz/rasulaimalov/blob/623f3430c0f205a1d4923faca9b9189c54aa8b04/%D0%9F%D0%A0-19.docx) |
